@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Volunteer Dashboard</title>
+  <link rel="stylesheet" href="volunteerDashboard.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">🍲 FoodShare</div>
+    <nav class="menu">
+      <a href="#" class="menu-item active" data-section="overview">🏠 Dashboard</a>
+      <a href="#" class="menu-item" data-section="available">📦 Available Donations</a>
+      <a href="#" class="menu-item" data-section="tasks">📝 My Tasks</a>
+      <a href="#" class="menu-item" data-section="history">📜 History</a>
+      <a href="#" class="menu-item">⚙️ Settings</a>
+      <a href="index.html" class="menu-item logout">🚪 Logout</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Topbar -->
+    <header class="topbar">
+      <div class="top-right">
+        <div class="volunteer-info">Welcome, <strong>Volunteer</strong></div>
+        <button class="icon-btn" aria-label="Notifications">🔔</button>
+        <div class="avatar" title="Profile">V</div>
+      </div>
+    </header>
+
+    <!-- Sections -->
+    <section class="content-section active" id="overview">
+      <h3>Dashboard Overview</h3>
+      <div class="cards">
+        <div class="card accent-1">
+          <div class="card-title">Pickups Completed</div>
+          <div class="card-value">8</div>
+        </div>
+        <div class="card accent-2">
+          <div class="card-title">Pending Pickups</div>
+          <div class="card-value">3</div>
+        </div>
+        <div class="card accent-3">
+          <div class="card-title">Meals Delivered</div>
+          <div class="card-value">400+</div>
+        </div>
+        <div class="card accent-4">
+          <div class="card-title">Hours Volunteered</div>
+          <div class="card-value">26</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="available">
+      <h3>Available Donations</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Food Name</th>
+            <th>Quantity</th>
+            <th>Pickup Time</th>
+            <th>Location</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Biryani</td>
+            <td>50</td>
+            <td>2:00 PM</td>
+            <td>Dhanmondi, Dhaka</td>
+            <td><button class="btn primary claim-btn">Claim</button></td>
+          </tr>
+          <tr>
+            <td>Vegetable Curry</td>
+            <td>30</td>
+            <td>3:30 PM</td>
+            <td>Uttara, Dhaka</td>
+            <td><button class="btn primary claim-btn">Claim</button></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- Map Preview -->
+      <div class="map-preview">
+        <h4>Pickup Locations Map</h4>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.902781688789!2d90.3742!3d23.7509!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755bf50117f7b33%3A0x8e0b3ed0c83fddbb!2sDhanmondi%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1691234567890"
+          width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+    </section>
+
+    <section class="content-section" id="tasks">
+      <h3>My Tasks</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Food Name</th>
+            <th>Pickup Location</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Pasta</td>
+            <td>Banani, Dhaka</td>
+            <td>Accepted</td>
+            <td><button class="btn ghost">Mark as Picked Up</button></td>
+          </tr>
+          <tr>
+            <td>Chicken Curry</td>
+            <td>Gulshan, Dhaka</td>
+            <td>Picked Up</td>
+            <td><button class="btn ghost">Mark as Delivered</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="content-section" id="history">
+      <h3>History</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Food Name</th>
+            <th>Location</th>
+            <th>Delivered Time</th>
+            <th>Meals Served</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Rice & Lentils</td>
+            <td>Mirpur, Dhaka</td>
+            <td>Aug 20, 2025 - 6:00 PM</td>
+            <td>60</td>
+          </tr>
+          <tr>
+            <td>Soup</td>
+            <td>Mohakhali, Dhaka</td>
+            <td>Aug 18, 2025 - 1:30 PM</td>
+            <td>25</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <script src="volunteerDashboard.js"></script>
+</body>
+</html>

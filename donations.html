@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Donations</title>
+  <link rel="stylesheet" href="adminDashboard.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">⚙️ AdminPanel</div>
+    <nav class="menu">
+      <a href="adminDashboard.html" class="menu-item">🏠 Dashboard</a>
+      <a href="donors.html" class="menu-item">👤 Donors</a>
+      <a href="volunteers.html" class="menu-item">🤝 Volunteers</a>
+      <a href="#" class="menu-item active">🍲 Donations</a>
+      <a href="reports.html" class="menu-item">📊 Reports</a>
+      <a href="#" class="menu-item">⚙️ Settings</a>
+      <a href="index.html" class="menu-item logout">🚪 Logout</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Topbar -->
+    <header class="topbar">
+      <div class="admin-info">Welcome, <strong>Admin</strong></div>
+      <div class="top-right">
+        <button class="icon-btn" aria-label="Notifications">🔔</button>
+        <div class="avatar" title="Your Profile">A</div>
+      </div>
+    </header>
+
+    <!-- Donations Section -->
+    <section class="content-section fade-in" id="donations-section">
+      <h3>Donations Management</h3>
+
+      <!-- Action Buttons -->
+      <div class="actions">
+        <button class="btn primary hoverable" id="addDonationBtn">➕ Add Donation</button>
+      </div>
+
+      <!-- Search / Filter -->
+      <div class="search-container">
+        <input type="text" id="donationSearch" placeholder="Search by donor, food, location...">
+        <select id="donationStatus">
+          <option value="">All Status</option>
+          <option value="Pending">Pending</option>
+          <option value="Picked Up">Picked Up</option>
+          <option value="Delivered">Delivered</option>
+        </select>
+      </div>
+
+      <!-- Donations Table -->
+      <table class="donation-table" id="donationTable">
+        <thead>
+          <tr>
+            <th>Donor Name</th>
+            <th>Food Items</th>
+            <th>Quantity</th>
+            <th>Pickup Time</th>
+            <th>Location</th>
+            <th>Volunteer Assigned</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Rahim</td>
+            <td>Rice, Curry</td>
+            <td>50</td>
+            <td>10:00 AM</td>
+            <td>Dhaka</td>
+            <td>Rahim Volunteer</td>
+            <td><span class="status pending">Pending</span></td>
+            <td><button class="btn ghost remove-btn">🗑️ Remove</button></td>
+          </tr>
+          <tr>
+            <td>Saim</td>
+            <td>Rice, Curry</td>
+            <td>50</td>
+            <td>10:00 AM</td>
+            <td>Dhaka</td>
+            <td>Rahim Volunteer</td>
+            <td><span class="status assigned">Picked Up</span></td>
+            <td><button class="btn ghost remove-btn">🗑️ Remove</button></td>
+          </tr>
+          <tr>
+            <td>Ayesha</td>
+            <td>Bread, Cake</td>
+            <td>30</td>
+            <td>2:00 PM</td>
+            <td>Chittagong</td>
+            <td>Karim Volunteer</td>
+            <td><span class="status completed">Delivered</span></td>
+            <td><button class="btn ghost remove-btn">🗑️ Remove</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Add Donation Modal -->
+    <div id="addDonationModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h4>Add New Donation</h4>
+        <form id="addDonationForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="donorName">Donor Name</label>
+              <input type="text" id="donorName" required>
+            </div>
+            <div class="form-group">
+              <label for="foodItems">Food Items</label>
+              <input type="text" id="foodItems" placeholder="Comma separated" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="quantity">Quantity</label>
+              <input type="number" id="quantity" min="1" required>
+            </div>
+            <div class="form-group">
+              <label for="pickupTime">Pickup Time</label>
+              <input type="time" id="pickupTime" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="location">Pickup Location</label>
+              <input type="text" id="location" required>
+            </div>
+            <div class="form-group">
+              <label for="volunteerAssign">Volunteer Assigned</label>
+              <input type="text" id="volunteerAssign" placeholder="Optional">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="status">Status</label>
+              <select id="status" required>
+                <option value="Pending">Pending</option>
+                <option value="Picked Up">Picked Up</option>
+                <option value="Delivered">Delivered</option>
+              </select>
+            </div>
+          </div>
+          <div class="actions">
+            <button type="submit" class="btn primary hoverable">Add Donation</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="donations.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Donors</title>
+    <link rel="stylesheet" href="adminDashboard.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">⚙️ AdminPanel</div>
+        <nav class="menu">
+            <a href="adminDashboard.html" class="menu-item">🏠 Dashboard</a>
+            <a href="donors.html" class="menu-item ">👤 Donors</a>
+            <a href="volunteers.html" class="menu-item active">🤝 Volunteers</a>
+            <a href="donations.html" class="menu-item">🍲 Donations</a>
+            <a href="reports.html" class="menu-item">📊 Reports</a>
+            <a href="#" class="menu-item">⚙️ Settings</a>
+            <a href="index.html" class="menu-item logout">🚪 Logout</a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Topbar -->
+        <header class="topbar">
+            <div class="admin-info">Welcome, <strong>Admin</strong></div>
+            <div class="top-right">
+                <button class="icon-btn" aria-label="Notifications">🔔</button>
+                <div class="avatar" title="Your Profile">A</div>
+            </div>
+        </header>
+
+
+        <!-- Volunteer Section -->
+        <section class="content-section fade-in" id="volunteers-section">
+            <h3>Volunteers Management</h3>
+
+            <!-- Action Buttons -->
+            <div class="actions">
+                <button class="btn primary hoverable" id="addVolunteerBtn">➕ Add Volunteer</button>
+            </div>
+
+            <!-- Search -->
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="volunteerSearch" placeholder="Search by name or email...">
+                    <select id="volunteerStatus">
+                        <option value="">All Status</option>
+                        <option value="Active">Active</option>
+                        <option value="Inactive">Inactive</option>
+                        <option value="On Duty">On Duty</option>
+                        <option value="Off Duty">Off Duty</option>
+                    </select>
+                    <span class="search-icon">🔍</span>
+                </div>
+            </div>
+
+            <!-- Volunteers Table -->
+            <table class="donation-table" id="volunteerTable">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Contact</th>
+                        <th>Assigned Areas</th>
+                        <th>Total Pickups</th>
+                        <th>Status</th>
+                        <th>Last Active</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Rahim</td>
+                        <td>rahim@gmail.com</td>
+                        <td>017XXXXXXXX</td>
+                        <td>Area A, Area B</td>
+                        <td>25</td>
+                        <td><span class="status completed">Active</span></td>
+                        <td>2025-08-02</td>
+                        <td><button class="btn ghost remove-btn">🗑️ Remove</button></td>
+                    </tr>
+                    <tr>
+                        <td>Karim</td>
+                        <td>karim@gmail.com</td>
+                        <td>018XXXXXXXX</td>
+                        <td>Area C</td>
+                        <td>10</td>
+                        <td><span class="status pending">Inactive</span></td>
+                        <td>2025-07-30</td>
+                        <td><button class="btn ghost remove-btn">🗑️ Remove</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Add Volunteer Modal -->
+        <div id="addVolunteerModal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h4>Add New Volunteer</h4>
+                <form id="addVolunteerForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="volName">Name</label>
+                            <input type="text" id="volName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="volEmail">Email</label>
+                            <input type="email" id="volEmail" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="volContact">Contact</label>
+                            <input type="text" id="volContact" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="volAreas">Assigned Areas</label>
+                            <input type="text" id="volAreas" placeholder="Comma separated" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="volStatus">Status</label>
+                            <select id="volStatus" required>
+                                <option value="Active">Active</option>
+                                <option value="Inactive">Inactive</option>
+                                <option value="On Duty">On Duty</option>
+                                <option value="Off Duty">Off Duty</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="actions">
+                        <button type="submit" class="btn primary hoverable">Add Volunteer</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+
+
+    </main>
+
+    <script src="volunteers.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Reports</title>
+  <link rel="stylesheet" href="adminDashboard.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="logo">⚙️ AdminPanel</div>
+    <nav class="menu">
+      <a href="adminDashboard.html" class="menu-item">🏠 Dashboard</a>
+      <a href="donors.html" class="menu-item">👤 Donors</a>
+      <a href="volunteers.html" class="menu-item">🤝 Volunteers</a>
+      <a href="donations.html" class="menu-item">🍲 Donations</a>
+      <a href="#" class="menu-item active">📊 Reports</a>
+      <a href="#" class="menu-item">⚙️ Settings</a>
+      <a href="index.html" class="menu-item logout">🚪 Logout</a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Topbar -->
+    <header class="topbar">
+      <div class="admin-info">Welcome, <strong>Admin</strong></div>
+      <div class="top-right">
+        <button class="icon-btn" aria-label="Notifications">🔔</button>
+        <div class="avatar" title="Your Profile">A</div>
+      </div>
+    </header>
+
+    <!-- Reports Section -->
+    <section class="content-section fade-in" id="reports-section">
+      <h3>Reports & Analytics</h3>
+
+      <!-- Download PDF Button -->
+      <div class="actions" style="margin: 1rem 0;">
+        <button id="downloadPDF" class="btn primary hoverable">📄 Download PDF</button>
+      </div>
+
+      <!-- Overview Cards -->
+      <div class="cards">
+        <div class="card accent-1 lift">
+          <div class="card-title">Total Donations</div>
+          <div class="card-value">120</div>
+        </div>
+        <div class="card accent-2 lift">
+          <div class="card-title">Total Donors</div>
+          <div class="card-value">45</div>
+        </div>
+        <div class="card accent-3 lift">
+          <div class="card-title">Total Volunteers</div>
+          <div class="card-value">25</div>
+        </div>
+        <div class="card accent-4 lift">
+          <div class="card-title">Meals Served</div>
+          <div class="card-value">3500+</div>
+        </div>
+        <div class="card accent-5 lift">
+          <div class="card-title">Pending Pickups</div>
+          <div class="card-value">8</div>
+        </div>
+      </div>
+
+      <!-- Charts -->
+      <div class="charts">
+        <div class="chart-container">
+          <canvas id="lineChart"></canvas>
+        </div>
+        <div class="chart-container">
+          <canvas id="pieChart"></canvas>
+        </div>
+      </div>
+
+      <!-- Recent Activity Table -->
+      <div class="recent-activity">
+        <h4>Recent Donations</h4>
+        <table class="donation-table" id="recentDonations">
+          <thead>
+            <tr>
+              <th>Donor Name</th>
+              <th>Food Items</th>
+              <th>Quantity</th>
+              <th>Pickup Time</th>
+              <th>Location</th>
+              <th>Volunteer Assigned</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Rahim</td>
+              <td>Rice, Curry</td>
+              <td>50</td>
+              <td>10:00 AM</td>
+              <td>Dhaka</td>
+              <td>Rahim Volunteer</td>
+              <td><span class="status pending">Pending</span></td>
+            </tr>
+            <tr>
+              <td>Ayesha</td>
+              <td>Bread, Cake</td>
+              <td>30</td>
+              <td>2:00 PM</td>
+              <td>Chittagong</td>
+              <td>Karim Volunteer</td>
+              <td><span class="status delivered">Delivered</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="reports.js"></script>
+</body>
+</html>

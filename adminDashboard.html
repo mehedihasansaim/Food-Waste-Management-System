@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="adminDashboard.css">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">⚙️ AdminPanel</div>
+        <nav class="menu">
+            <a href="#" class="menu-item active">🏠 Dashboard</a>
+            <a href="donors.html" class="menu-item">👤 Donors</a>
+            <a href="volunteers.html" class="menu-item">🤝 Volunteers</a>
+            <a href="donations.html" class="menu-item">🍲 Donations</a>
+            <a href="reports.html" class="menu-item">📊 Reports</a>
+            <a href="#" class="menu-item">⚙️ Settings</a>
+            <a href="index.html" class="menu-item logout">🚪 Logout</a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Topbar -->
+        <header class="topbar">
+            <div class="admin-info">Welcome, <strong>Admin</strong></div>
+            <div class="top-right">
+                <button class="icon-btn" aria-label="Notifications">🔔</button>
+                <div class="avatar" title="Your Profile">A</div>
+            </div>
+        </header>
+
+        <!-- Dashboard Overview -->
+        <section class="content-section fade-in">
+            <h3>Dashboard Overview</h3>
+
+            <div class="cards">
+                <div class="card accent-1 lift">
+                    <div class="card-title">Total Donations</div>
+                    <div class="card-value">120</div>
+                </div>
+                <div class="card accent-2 lift">
+                    <div class="card-title">Meals Served</div>
+                    <div class="card-value">3,450+</div>
+                </div>
+                <div class="card accent-3 lift">
+                    <div class="card-title">Active Volunteers</div>
+                    <div class="card-value">34</div>
+                </div>
+                <div class="card accent-4 lift">
+                    <div class="card-title">Pending Pickups</div>
+                    <div class="card-value">5</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recent Donations Table -->
+        <section class="content-section fade-up">
+            <h4>Recent Donations</h4>
+            <table class="donation-table">
+                <thead>
+                    <tr>
+                        <th>Food</th>
+                        <th>Donor</th>
+                        <th>Quantity</th>
+                        <th>Pickup Time</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Rice, Curry</td>
+                        <td>Rahim</td>
+                        <td>50</td>
+                        <td>2:00 PM</td>
+                        <td><span class="status pending">Pending</span></td>
+                    </tr>
+                    <tr>
+                        <td>Bread, Vegetables</td>
+                        <td>Karim</td>
+                        <td>30</td>
+                        <td>12:30 PM</td>
+                        <td><span class="status completed">Completed</span></td>
+                    </tr>
+                    <tr>
+                        <td>Chicken Biryani</td>
+                        <td>Ayesha</td>
+                        <td>80</td>
+                        <td>4:00 PM</td>
+                        <td><span class="status assigned">Assigned</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Impact Stats -->
+        <section class="content-section fade-in">
+            <h4>Donation Trends</h4>
+            <canvas id="donationChart"></canvas>
+        </section>
+
+        <section class="content-section fade-in">
+            <h4>Donation Status Distribution</h4>
+            <canvas id="statusChart"></canvas>
+        </section>
+
+
+
+        <script src="adminDashboard.js"></script>
+</body>
+
+</html>

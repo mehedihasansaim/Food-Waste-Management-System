@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Donors</title>
+    <link rel="stylesheet" href="adminDashboard.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">⚙️ AdminPanel</div>
+        <nav class="menu">
+            <a href="adminDashboard.html" class="menu-item">🏠 Dashboard</a>
+            <a href="#" class="menu-item active">👤 Donors</a>
+            <a href="volunteers.html" class="menu-item">🤝 Volunteers</a>
+            <a href="donations.html" class="menu-item">🍲 Donations</a>
+            <a href="reports.html" class="menu-item">📊 Reports</a>
+            <a href="#" class="menu-item">⚙️ Settings</a>
+            <a href="index.html" class="menu-item logout">🚪 Logout</a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Topbar -->
+        <header class="topbar">
+            <div class="admin-info">Welcome, <strong>Admin</strong></div>
+            <div class="top-right">
+                <button class="icon-btn" aria-label="Notifications">🔔</button>
+                <div class="avatar" title="Your Profile">A</div>
+            </div>
+        </header>
+
+        <!-- Donors Section -->
+        <section class="content-section fade-in" id="donors-section">
+            <h3>Donors Management</h3>
+
+            <!-- Search -->
+            <div class="search-container">
+                <div class="search-bar">
+                    <input type="text" id="donorSearch" placeholder="Search by name or email...">
+                    <select id="statusFilter">
+                        <option value="">All Status</option>
+                        <option value="Active">Active</option>
+                        <option value="Inactive">Inactive</option>
+                    </select>
+                    <span class="search-icon">🔍</span>
+                </div>
+            </div>
+
+
+            <!-- Donors Table -->
+            <table class="donation-table" id="donorTable">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Contact</th>
+                        <th>Organization</th>
+                        <th>Total Donations</th>
+                        <th>Last Donation</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Saim</td>
+                        <td>saim@gmail.com</td>
+                        <td>017XXXXXXXX</td>
+                        <td>DIU Cafe</td>
+                        <td>12</td>
+                        <td>2025-08-01</td>
+                        <td><span class="status completed">Active</span></td>
+                    </tr>
+                    <tr>
+                        <td>Rahim</td>
+                        <td>rahim@gmail.com</td>
+                        <td>017XXXXXXXX</td>
+                        <td>Hotel XYZ</td>
+                        <td>12</td>
+                        <td>2025-08-01</td>
+                        <td><span class="status completed">Active</span></td>
+                    </tr>
+                    <tr>
+                        <td>Mehedi</td>
+                        <td>mehedi@gmail.com</td>
+                        <td>017XXXXXXXX</td>
+                        <td>DIU Cafe</td>
+                        <td>12</td>
+                        <td>2025-08-01</td>
+                        <td><span class="status pending">Inactive</span></td>
+                    </tr>
+                    <tr>
+                        <td>Karim</td>
+                        <td>karim@gmail.com</td>
+                        <td>018XXXXXXXX</td>
+                        <td>Restaurant ABC</td>
+                        <td>5</td>
+                        <td>2025-07-28</td>
+                        <td><span class="status pending">Inactive</span></td>
+                    </tr>
+                    <tr>
+                        <td>Ayesha</td>
+                        <td>ayesha@gmail.com</td>
+                        <td>019XXXXXXXX</td>
+                        <td>Cafe 123</td>
+                        <td>8</td>
+                        <td>2025-08-02</td>
+                        <td><span class="status assigned">Active</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </main>
+
+    <script src="donors.js"></script>
+</body>
+
+</html>

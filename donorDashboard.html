@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donor Dashboard</title>
+  <link rel="stylesheet" href="donorDashboard.css">
+</head>
+
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="logo">🍲 FoodShare</div>
+    <nav class="menu">
+      <!-- <a href="#" class="menu-item active" data-section="overview">🏠 Dashboard</a> -->
+      <a href="#" class="menu-item active">🏠 Dashboard</a>
+      <a href="#my-donations" class="menu-item">📋 My Donations</a>
+      <a href="#" class="menu-item">⚙️ Settings</a>
+      <!-- <a href="#" class="menu-item" data-section="settings">⚙️ Settings</a> -->
+      <a href="index.html" class="menu-item ">🚪 Logout</a>
+    </nav>
+  </aside>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <!-- Top Bar -->
+    <header class="topbar">
+      <div class="donor-info">Welcome, <strong>Donor</strong> Md Mehedi Hasan Saim</div>
+      <div class="top-right">
+        <button class="icon-btn" aria-label="Notifications">🔔</button>
+        <div class="avatar" title="Your profile">D</div>
+      </div>
+    </header>
+
+    <!-- Dashboard Overview -->
+    <section class="content-section active fade-in" id="overview">
+      <h3>Dashboard Overview</h3>
+
+      <div class="cards">
+        <div class="card accent-1 lift">
+          <div class="card-title">Total Donations</div>
+          <div class="card-value">12</div>
+        </div>
+        <div class="card accent-2 lift">
+          <div class="card-title">Meals Served</div>
+          <div class="card-value">350+</div>
+        </div>
+        <div class="card accent-3 lift">
+          <div class="card-title">Pending Pickups</div>
+          <div class="card-value">2</div>
+        </div>
+      </div>
+
+      <!-- Add Donation Form -->
+      <div class="panel fade-up">
+        <h4>Add Food Donation</h4>
+        <form class="donation-form" id="donationForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="foodName">Food Names</label>
+              <input id="foodName" type="text" placeholder="e.g., Rice, Curry, Bread" required>
+            </div>
+            <div class="form-group">
+              <label for="quantity">Quantity (people served)</label>
+              <input id="quantity" type="number" min="1" placeholder="e.g., 50" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="pickupTime">Pickup Time</label>
+              <input id="pickupTime" type="time" required>
+            </div>
+            <div class="form-group">
+              <label for="location">Pickup Location</label>
+              <input id="location" type="text" placeholder="Enter pickup location" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group full">
+              <label for="foodImage">Food Picture</label>
+              <label class="file-label hoverable">
+                <input id="foodImage" type="file" accept="image/*">
+                <span class="file-cta">📷 Choose an image</span>
+                <span class="file-name" id="fileName">No file chosen</span>
+              </label>
+              <div class="preview" id="imagePreview" aria-live="polite"></div>
+            </div>
+          </div>
+          <div class="actions">
+            <button type="submit" class="btn primary hoverable">Submit Donation</button>
+            <button type="reset" class="btn ghost hoverable">Reset</button>
+          </div>
+        </form>
+        <div id="toast" class="toast" role="status" aria-live="polite">✅ Donation submitted (demo)</div>
+      </div>
+    </section>
+
+
+    <!-- My Donations Section -->
+    <section class="content-section fade-in" id="my-donations">
+      <h4>My Donations</h4>
+
+      <!-- Search Bar -->
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="🔍 Search donations...">
+      </div>
+
+      <!-- Donations Table -->
+      <div class="table-container">
+        <table class="donation-table">
+          <thead>
+            <tr>
+              <th>Food Name</th>
+              <th>Quantity</th>
+              <th>Pickup Time</th>
+              <th>Location</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="donationTableBody">
+            <tr>
+              <td>Biriyani</td>
+              <td>50</td>
+              <td>12:30 PM</td>
+              <td>Dhaka City Center</td>
+              <td><span class="status completed">Delivered</span></td>
+            </tr>
+            <tr>
+              <td>Pasta</td>
+              <td>40</td>
+              <td>6:00 PM</td>
+              <td>Dhanmondi</td>
+              <td><span class="status ongoing">On the Way</span></td>
+            </tr>
+            <tr>
+              <td>Bread & Soup</td>
+              <td>10</td>
+              <td>12:30 PM</td>
+              <td>Savar</td>
+              <td><span class="status completed">Delivered</span></td>
+            </tr>
+            <tr>
+              <td>Rice & Curry</td>
+              <td>30</td>
+              <td>12:30 PM</td>
+              <td>Dhaka City Center</td>
+              <td><span class="status completed">Delivered</span></td>
+            </tr>
+            <tr>
+              <td>Bread & Soup</td>
+              <td>30</td>
+              <td>3:00 PM</td>
+              <td>Banani</td>
+              <td><span class="status pending">Pending</span></td>
+            </tr>
+            <tr>
+              <td>Pasta</td>
+              <td>40</td>
+              <td>6:00 PM</td>
+              <td>Dhanmondi</td>
+              <td><span class="status ongoing">On the Way</span></td>
+            </tr>
+            <tr>
+              <td>Kacchi</td>
+              <td>30</td>
+              <td>4:00 PM</td>
+              <td>Ashulia</td>
+              <td><span class="status pending">Pending</span></td>
+            </tr>
+            <tr>
+              <td>Bread & Soup</td>
+              <td>30</td>
+              <td>3:00 PM</td>
+              <td>Banani</td>
+              <td><span class="status pending">Pending</span></td>
+            </tr>
+            <tr>
+              <td>Biriyani</td>
+              <td>10</td>
+              <td>12:30 PM</td>
+              <td>Dhaka City Center</td>
+              <td><span class="status completed">Delivered</span></td>
+            </tr>
+            <tr>
+              <td>Burger</td>
+              <td>10</td>
+              <td>12:30 PM</td>
+              <td>Banani</td>
+              <td><span class="status completed">Delivered</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+
+  </main>
+
+  <script src="donorDashboard.js"></script>
+</body>
+
+</html>

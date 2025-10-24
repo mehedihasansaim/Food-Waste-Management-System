@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Waste Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">🍲 FoodShare</div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#">Live Map</a></li>
+        <li><a href="donorDashboard.html">Donate Food</a></li>
+        <li><a href="volunteerDashboard.html">Volunteer</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="adminDashboard.html">Admin</a></li>
+      </ul>
+      <button class="menu-toggle">☰</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+<section class="hero">
+  <!-- Background slides -->
+  <div class="hero-slide" style="background-image: url('https://outline-prod.imgix.net/20200226-KHgygUAuHBWErRjBSOtR?auto=format&q=60&w=1280&s=be84707d5f67ab870d9c2ba02dd89686');"></div>
+  <div class="hero-slide" style="background-image: url('https://refed.org/uploads/consumer-food-waste-page.png?_cchid=83484a347daa7334dcfa762022abf831');"></div>
+  <div class="hero-slide" style="background-image: url('assets/9.jpg');"></div>
+
+  <!-- Content -->
+  <div class="hero-content">
+    <h1>Turn Surplus Food into Shared Meals</h1>
+    <p>Connecting restaurants & volunteers to reduce food waste and feed the needy.</p>
+    <div class="hero-buttons">
+      <a href="donorDashboard.html" class="btn primary">Donate Food</a>
+      <a href="volunteerDashboard.html" class="btn secondary">Join as Volunteer</a>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Impact Stats -->
+  <section class="impact-stats">
+    <div class="stats-container">
+      <div class="stat-card stat1">
+        <h3 class="counter" data-target="12450">0</h3>
+        <p>Meals Delivered</p>
+      </div>
+      <div class="stat-card stat2">
+        <h3 class="counter" data-target="320">0</h3>
+        <p>Donors Registered</p>
+      </div>
+      <div class="stat-card stat3">
+        <h3 class="counter" data-target="540">0</h3>
+        <p>Volunteers Active</p>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- How It Works -->
+  <section class="how-it-works" id="how-it-works">
+    <h2>How It Works</h2>
+    <div class="steps">
+      <div class="step-card">
+        <img src="assets/donor_post.jpg" alt="Donor Posts">
+        <h3>Donor Posts</h3>
+        <p>Restaurants & hotels list surplus food with location & time.</p>
+      </div>
+      <div class="step-card">
+        <img src="assets/Volunteer Picks Up.jpg" alt="Volunteer Picks Up">
+        <h3>Volunteer Picks Up</h3>
+        <p>Nearby volunteers accept and collect the food safely.</p>
+      </div>
+      <div class="step-card">
+        <img src="assets/Delivered.jpg" alt="Delivered">
+        <h3>Delivered</h3>
+        <p>Food reaches people in need — fast, safe & efficient.</p>
+      </div>
+    </div>
+  </section>
+
+
+
+
+<section class="gallery-section" id="gallery">
+  <h2>Our Impact in Action</h2>
+  <p>See how our volunteers deliver food to those in need.</p>
+
+  <!-- Filter Buttons -->
+  <div class="filter-buttons">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="volunteer">Volunteers</button>
+    <button class="filter-btn" data-filter="children">Children</button>
+    <button class="filter-btn" data-filter="distribution">Distribution</button>
+  </div>
+
+  <!-- Gallery Grid -->
+  <div class="gallery-grid">
+    <div class="gallery-item volunteer">
+      <img src="assets/6.jpg" alt="Volunteer delivering food" class="lightbox-img">
+      <div class="overlay"><p>Volunteer delivering meals</p></div>
+    </div>
+    <div class="gallery-item volunteer">
+      <img src="assets/7.jpg" alt="Volunteer delivering food" class="lightbox-img">
+      <div class="overlay"><p>Volunteer delivering meals</p></div>
+    </div>
+    <div class="gallery-item children">
+      <img src="assets/9.jpg" alt="Children receiving food" class="lightbox-img">
+      <div class="overlay"><p>Children receiving meals</p></div>
+    </div>
+    <div class="gallery-item children">
+      <img src="assets/3.jpg" alt="Children receiving food" class="lightbox-img">
+      <div class="overlay"><p>Children receiving meals</p></div>
+    </div>
+    <div class="gallery-item distribution">
+      <img src="assets/1.jpg" alt="Food distribution" class="lightbox-img">
+      <div class="overlay"><p>Food distribution</p></div>
+    </div>
+    <div class="gallery-item distribution">
+      <img src="assets/2.jpg" alt="Food distribution" class="lightbox-img">
+      <div class="overlay"><p>Food distribution</p></div>
+    </div>
+    <div class="gallery-item volunteer">
+      <img src="assets/13.jpg" alt="Volunteer activity" class="lightbox-img">
+      <div class="overlay"><p>Volunteer collecting food</p></div>
+    </div>
+    <div class="gallery-item volunteer">
+      <img src="assets/Volunteer Picks Up.jpg" alt="Volunteer activity" class="lightbox-img">
+      <div class="overlay"><p>Volunteer collecting food</p></div>
+    </div>
+  </div>
+</section>
+<!-- Lightbox Modal -->
+<div id="lightbox-modal" class="lightbox-modal">
+  <span class="close">&times;</span>
+  <img class="lightbox-content" id="lightbox-img">
+  <div id="lightbox-caption"></div>
+</div>
+
+
+
+
+  <!-- Why Join Us -->
+  <section class="why-join" id="why-join">
+    <h2>Why Join Us?</h2>
+    <div class="benefits-row">
+      <div class="benefit-item">
+        <div class="icon-circle">
+          <img src="assets//9.jpg" alt="Reduce Waste">
+        </div>
+        <h3>Reduce Food Waste</h3>
+        <p>Save surplus meals from being wasted every day.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="icon-circle">
+          <img src="assets/7.jpg" alt="Help Hungry People">
+        </div>
+        <h3>Help Hungry People</h3>
+        <p>Provide fresh meals to families in need.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="icon-circle">
+          <img src="assets/13.jpg" alt="Community">
+        </div>
+        <h3>Build Stronger Communities</h3>
+        <p>Connect donors, volunteers, and NGOs together.</p>
+      </div>
+      <div class="benefit-item">
+        <div class="icon-circle">
+          <img src="assets/14.jpg" alt="Green Planet">
+        </div>
+        <h3>Protect the Planet</h3>
+        <p>Less food waste means a greener, cleaner Earth.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FAQ Section -->
+  <section class="faq" id="faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-container">
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Is the food safe to eat?
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes, all food is freshly prepared and carefully handled. Volunteers ensure safe pickup and delivery
+            following hygiene standards.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          How can I donate food?
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <p>Restaurants, hotels, or event managers can register on our platform and list surplus food with details and
+            location.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Do volunteers get paid?
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <p>No, volunteers are not paid. They join the mission to help society, though NGOs may provide allowances in
+            some cases.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          Can individuals request food?
+          <span class="arrow">▼</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes, NGOs and local communities can request food distribution for their members in need.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Testimonials Section -->
+  <section class="testimonials" id="testimonials">
+    <h2>What People Say</h2>
+    <div class="testimonial-slider">
+      <div class="testimonial-card active">
+        <p>"Thanks to this platform, our hotel’s leftover food is now feeding people instead of going to waste."</p>
+        <h3>- Restaurant Owner</h3>
+      </div>
+
+      <div class="testimonial-card">
+        <p>"I feel proud to be a volunteer. Delivering meals to people in need gives me real happiness."</p>
+        <h3>- Volunteer</h3>
+      </div>
+
+      <div class="testimonial-card">
+        <p>"Our community now receives regular meals. This project brings hope to many families."</p>
+        <h3>- NGO Representative</h3>
+      </div>
+    </div>
+
+    <!-- Slider Controls -->
+    <div class="testimonial-controls">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </section>
+
+
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Have questions or suggestions? We’d love to hear from you. Fill out the form below and we’ll get back to you
+      soon.</p>
+
+    <form class="contact-form" id="contactForm">
+      <div class="form-group">
+        <input type="text" placeholder="Your Name" required>
+      </div>
+      <div class="form-group">
+        <input type="email" placeholder="Your Email" required>
+      </div>
+      <div class="form-group">
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+      </div>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <!-- Success Message -->
+    <div class="success-message" id="successMessage">
+      ✅ Thank you! Your message has been sent successfully.
+    </div>
+
+    <!-- Google Map Embed -->
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.788253366959!2d90.37395247418974!3d23.754929188604653!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b8acee7024e7%3A0xb04f22600c641c59!2zRGFmZm9kaWwgSW50ZXJuYXRpb25hbCBVbml2ZXJzaXR5KE1haW4gY2FtcHVzKSxUb3dlci0wNSwgU2hvYmhhbmJhZywgNC8yIOCmruCmv-CmsOCmquCngeCmsCDgprjgp5zgppUsIOCmouCmvuCmleCmviAxMjA3!5e0!3m2!1sbn!2sbd!4v1756811361939!5m2!1sbn!2sbd"
+        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+
+
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 FoodShare | Made with ❤️ to fight food waste</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
